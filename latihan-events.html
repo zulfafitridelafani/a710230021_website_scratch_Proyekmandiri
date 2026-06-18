@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Latihan Events</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+.header{
+background:linear-gradient(135deg,#f44336,#ff8a80);
+padding:50px;
+text-align:center;
+color:white;
+}
+
+.header h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+color:#f44336;
+margin-bottom:15px;
+}
+
+.option{
+margin:10px 0;
+display:block;
+cursor:pointer;
+}
+
+.option input{
+margin-right:10px;
+}
+
+.btn{
+display:block;
+margin:30px auto;
+background:#f44336;
+color:white;
+border:none;
+padding:15px 30px;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#d32f2f;
+}
+
+#hasil{
+margin-top:20px;
+text-align:center;
+font-size:24px;
+font-weight:bold;
+}
+
+.kembali{
+display:block;
+width:250px;
+margin:20px auto;
+text-align:center;
+padding:12px;
+background:#333;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+.nilai-box{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+<div class="navbar">
+
+    <div class="menu">
+        <a href="dashboard.html">Home</a>
+        <a href="materi.html">Materi</a>
+        <a href="latihan.html">Latihan</a>
+        <a href="kuis.html">Kuis</a>
+    </div>
+
+</div>
+
+<h1>⚡ Latihan Events</h1>
+
+<p>Jawablah 10 soal berikut dengan benar</p>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+<h3>1. Events digunakan untuk...</h3>
+<label class="option"><input type="radio" name="q1" value="1">Memicu jalannya program</label>
+<label class="option"><input type="radio" name="q1" value="0">Mengubah warna</label>
+<label class="option"><input type="radio" name="q1" value="0">Memutar suara</label>
+<label class="option"><input type="radio" name="q1" value="0">Menyimpan file</label>
+</div>
+
+<div class="card">
+<h3>2. Blok When Green Flag Clicked berfungsi untuk...</h3>
+<label class="option"><input type="radio" name="q2" value="1">Menjalankan program</label>
+<label class="option"><input type="radio" name="q2" value="0">Menghapus program</label>
+<label class="option"><input type="radio" name="q2" value="0">Mengubah kostum</label>
+<label class="option"><input type="radio" name="q2" value="0">Mengganti sprite</label>
+</div>
+
+<div class="card">
+<h3>3. When Key Pressed akan aktif ketika...</h3>
+<label class="option"><input type="radio" name="q3" value="1">Tombol keyboard ditekan</label>
+<label class="option"><input type="radio" name="q3" value="0">Mouse digerakkan</label>
+<label class="option"><input type="radio" name="q3" value="0">Program ditutup</label>
+<label class="option"><input type="radio" name="q3" value="0">Sprite dihapus</label>
+</div>
+
+<div class="card">
+<h3>4. Broadcast digunakan untuk...</h3>
+<label class="option"><input type="radio" name="q4" value="1">Mengirim pesan antar sprite</label>
+<label class="option"><input type="radio" name="q4" value="0">Menambah skor</label>
+<label class="option"><input type="radio" name="q4" value="0">Mengubah warna</label>
+<label class="option"><input type="radio" name="q4" value="0">Menghapus sprite</label>
+</div>
+
+<div class="card">
+<h3>5. Events berwarna...</h3>
+<label class="option"><input type="radio" name="q5" value="1">Kuning</label>
+<label class="option"><input type="radio" name="q5" value="0">Biru</label>
+<label class="option"><input type="radio" name="q5" value="0">Hijau</label>
+<label class="option"><input type="radio" name="q5" value="0">Ungu</label>
+</div>
+
+<div class="card">
+<h3>6. Blok When This Sprite Clicked aktif saat...</h3>
+<label class="option"><input type="radio" name="q6" value="1">Sprite diklik</label>
+<label class="option"><input type="radio" name="q6" value="0">Keyboard ditekan</label>
+<label class="option"><input type="radio" name="q6" value="0">Program ditutup</label>
+<label class="option"><input type="radio" name="q6" value="0">Sprite bergerak</label>
+</div>
+
+<div class="card">
+<h3>7. Events membantu program menjadi...</h3>
+<label class="option"><input type="radio" name="q7" value="1">Interaktif</label>
+<label class="option"><input type="radio" name="q7" value="0">Diam</label>
+<label class="option"><input type="radio" name="q7" value="0">Lambat</label>
+<label class="option"><input type="radio" name="q7" value="0">Rusak</label>
+</div>
+
+<div class="card">
+<h3>8. Broadcast Message digunakan untuk...</h3>
+<label class="option"><input type="radio" name="q8" value="1">Mengirim perintah ke sprite lain</label>
+<label class="option"><input type="radio" name="q8" value="0">Menghapus sprite</label>
+<label class="option"><input type="radio" name="q8" value="0">Menyimpan proyek</label>
+<label class="option"><input type="radio" name="q8" value="0">Mengubah warna</label>
+</div>
+
+<div class="card">
+<h3>9. Events biasanya diletakkan di...</h3>
+<label class="option"><input type="radio" name="q9" value="1">Awal program</label>
+<label class="option"><input type="radio" name="q9" value="0">Tengah program</label>
+<label class="option"><input type="radio" name="q9" value="0">Akhir program</label>
+<label class="option"><input type="radio" name="q9" value="0">Tidak digunakan</label>
+</div>
+
+<div class="card">
+<h3>10. Fungsi utama Events adalah...</h3>
+<label class="option"><input type="radio" name="q10" value="1">Memulai atau memicu aksi</label>
+<label class="option"><input type="radio" name="q10" value="0">Mengubah suara</label>
+<label class="option"><input type="radio" name="q10" value="0">Menggambar sprite</label>
+<label class="option"><input type="radio" name="q10" value="0">Menghapus variabel</label>
+</div>
+
+<button class="btn" onclick="hitungNilai()">
+<i class="fa-solid fa-check"></i> Selesai
+</button>
+
+<div id="hasil"></div>
+
+<a href="latihan.html" class="kembali">
+⬅ Kembali ke Menu Latihan
+</a>
+
+</div>
+
+<script>
+
+function hitungNilai(){
+
+let skor=0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban=document.querySelector('input[name="q'+i+'"]:checked');
+
+if(jawaban){
+skor+=parseInt(jawaban.value);
+}
+
+}
+
+let nilai=skor*10;
+
+let kategori="";
+
+if(nilai>=90){
+kategori="🏆 Sangat Baik";
+}
+else if(nilai>=80){
+kategori="👍 Baik";
+}
+else if(nilai>=70){
+kategori="🙂 Cukup";
+}
+else{
+kategori="📚 Perlu Belajar Lagi";
+}
+
+document.getElementById("hasil").innerHTML=
+'<div class="nilai-box">Nilai Anda : <h2>'+nilai+'</h2>'+kategori+'</div>';
+
+}
+
+</script>
+
+</body>
+</html>

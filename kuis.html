@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kuis Akhir Scratch</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.quiz-container{
+    max-width:800px;
+    margin:40px auto;
+}
+
+.quiz-card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.quiz-number{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.quiz-question{
+    font-size:24px;
+    margin-bottom:25px;
+}
+
+.option{
+    display:block;
+    background:#f5f5f5;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.option:hover{
+    background:#e9e9e9;
+}
+
+.option input{
+    margin-right:10px;
+}
+
+.next-btn{
+    background:#5f2cff;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.next-btn:hover{
+    background:#4b1fe0;
+}
+
+.hasil{
+    text-align:center;
+}
+
+.hasil h1{
+    color:#5f2cff;
+    font-size:60px;
+}
+
+.progress{
+width:100%;
+height:20px;
+background:#ddd;
+border-radius:20px;
+overflow:hidden;
+margin-bottom:20px;
+}
+
+.progress-bar{
+height:100%;
+width:0%;
+background:#5f2cff;
+transition:.3s;
+}
+
+.info-kuis{
+display:flex;
+justify-content:space-between;
+margin-bottom:15px;
+font-weight:bold;
+color:#666;
+}
+
+.hasil p{
+font-size:20px;
+margin:10px 0;
+}
+
+.hasil .btn{
+margin:10px;
+display:inline-block;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+    <div class="menu">
+        <a href="dashboard.html">Home</a>
+        <a href="materi.html">Materi</a>
+        <a href="latihan.html">Latihan</a>
+        <a href="kuis.html">Kuis</a>
+    </div>
+
+</div>
+
+<div class="header">
+
+    <h1>📝 Kuis Akhir Scratch</h1>
+
+    <p>Jawablah setiap soal dengan benar</p>
+
+</div>
+
+<div class="quiz-container">
+<div class="quiz-card">
+
+<div class="progress">
+
+<div class="progress-bar" id="progressBar"></div>
+
+</div>
+
+<div class="info-kuis">
+
+<span id="nomor"></span>
+
+<span id="persen"></span>
+
+</div>
+
+<div class="quiz-question" id="soal"></div>
+
+<div id="jawaban"></div>
+
+<button class="next-btn" onclick="nextQuestion()">
+Next →
+</button>
+
+</div>
+</div>
+
+<script>
+
+const quiz = [
+
+{
+q:"Seorang siswa ingin membuat karakter bergerak ketika bendera hijau diklik. Blok yang harus digunakan pertama kali adalah ...",
+a:["Move 10 Steps","When Green Flag Clicked","Repeat","Play Sound"],
+c:1
+},
+
+{
+q:"Objek yang dapat diprogram pada Scratch disebut ...",
+a:["Backdrop","Sprite","Stage","Variable"],
+c:1
+},
+
+{
+q:"Mengapa Scratch cocok digunakan untuk pemula?",
+a:["Menggunakan sintaks yang rumit","Harus menghafal kode","Menggunakan blok visual yang mudah dipahami","Hanya dapat digunakan online"],
+c:2
+},
+
+{
+q:"Sebuah permainan memiliki karakter kucing yang bergerak. Kucing tersebut termasuk ...",
+a:["Sprite","Stage","Variable","Sound"],
+c:0
+},
+
+{
+q:"Saat membuat proyek Scratch, siswa melatih kemampuan berpikir komputasional karena ...",
+a:["Harus menggambar sendiri","Harus menyusun langkah secara logis","Harus memakai internet","Harus menghafal semua blok"],
+c:1
+},
+
+{
+q:"Seorang siswa memecah masalah besar menjadi beberapa bagian kecil sebelum membuat program. Ini merupakan konsep ...",
+a:["Pattern Recognition","Algorithm","Decomposition","Debugging"],
+c:2
+},
+
+{
+q:"Menemukan kesamaan pada beberapa masalah disebut ...",
+a:["Abstraction","Pattern Recognition","Looping","Events"],
+c:1
+},
+
+{
+q:"Fokus pada informasi penting dan mengabaikan detail yang tidak diperlukan disebut ...",
+a:["Abstraction","Variables","Sprite","Condition"],
+c:0
+},
+
+{
+q:"Algoritma adalah ...",
+a:["Karakter dalam Scratch","Urutan langkah penyelesaian masalah","Jenis variabel","Latar belakang permainan"],
+c:1
+},
+
+{
+q:"Siswa ingin membuat petunjuk langkah demi langkah agar temannya dapat menyelesaikan labirin. Ia sedang membuat ...",
+a:["Sprite","Algorithm","Backdrop","Sound"],
+c:1
+},
+
+{
+q:"Blok Move 10 Steps digunakan untuk ...",
+a:["Memutar suara","Mengubah kostum","Menggerakkan sprite","Menghapus sprite"],
+c:2
+},
+
+{
+q:"Jika sprite harus berpindah ke posisi tertentu pada layar, blok yang tepat adalah ...",
+a:["Go to x: y:","Play Sound","Repeat","Wait"],
+c:0
+},
+
+{
+q:"Blok Turn 15 Degrees digunakan untuk ...",
+a:["Menghapus sprite","Memutar sprite","Mengubah skor","Mengubah suara"],
+c:1
+},
+
+{
+q:"Seorang siswa ingin karakter bergerak ke kanan ketika tombol panah kanan ditekan. Ia perlu menggunakan kombinasi blok ...",
+a:["Motion dan Events","Sound dan Variables","Looks dan Sound","Operators dan Costume"],
+c:0
+},
+
+{
+q:"Kategori Motion pada Scratch ditandai dengan warna ...",
+a:["Hijau","Oranye","Biru","Ungu"],
+c:2
+},
+
+{
+q:"Blok When Green Flag Clicked berfungsi untuk ...",
+a:["Mengubah kostum","Menjalankan program","Menghapus sprite","Memutar suara"],
+c:1
+},
+
+{
+q:"Seorang siswa ingin program berjalan saat tombol spasi ditekan. Blok yang tepat adalah ...",
+a:["When Space Key Pressed","Repeat","Move 10 Steps","Forever"],
+c:0
+},
+
+{
+q:"Broadcast digunakan untuk ...",
+a:["Mengubah warna sprite","Mengirim pesan antar sprite","Menghapus variabel","Mengganti backdrop"],
+c:1
+},
+
+{
+q:"Ketika sprite A mengirim pesan ke sprite B menggunakan Broadcast, sprite B dapat ...",
+a:["Menerima pesan dan menjalankan aksi","Menghapus sprite A","Mengubah skor otomatis","Keluar dari program"],
+c:0
+},
+
+{
+q:"Kategori Events pada Scratch berwarna ...",
+a:["Biru","Kuning","Oranye","Hijau"],
+c:1
+},
+
+{
+q:"Repeat digunakan ketika ...",
+a:["Perintah perlu dijalankan berulang beberapa kali","Program harus berhenti","Suara harus diputar","Sprite harus dihapus"],
+c:0
+},
+
+{
+q:"Forever digunakan untuk ...",
+a:["Mengulang tanpa batas","Mengulang satu kali","Menghapus program","Menyimpan data"],
+c:0
+},
+
+{
+q:"Mengapa penggunaan Repeat lebih baik daripada menulis perintah yang sama berkali-kali?",
+a:["Program lebih panjang","Program lebih efisien","Program lebih lambat","Program lebih sulit dipahami"],
+c:1
+},
+
+{
+q:"Sebuah lampu lalu lintas harus berubah warna terus menerus. Blok yang paling tepat digunakan adalah ...",
+a:["Repeat","Forever","If","Wait"],
+c:1
+},
+
+{
+q:"Loop termasuk konsep ...",
+a:["Perulangan","Percabangan","Variabel","Debugging"],
+c:0
+},
+
+{
+q:"Blok If digunakan ketika ...",
+a:["Membuat suara","Menentukan aksi berdasarkan kondisi","Menghapus sprite","Mengubah kostum"],
+c:1
+},
+
+{
+q:"Jika skor lebih dari 10 maka pemain menang. Pernyataan tersebut menggunakan konsep ...",
+a:["Perulangan","Percabangan","Gerakan","Suara"],
+c:1
+},
+
+{
+q:"Blok If Else digunakan ketika ...",
+a:["Ada dua kemungkinan tindakan","Program berhenti","Sprite dihapus","Skor direset"],
+c:0
+},
+
+{
+q:"Pada permainan labirin, jika sprite menyentuh dinding maka kembali ke awal. Konsep yang digunakan adalah ...",
+a:["Motion","Conditionals","Sound","Looks"],
+c:1
+},
+
+{
+q:"Conditionals membantu program untuk ...",
+a:["Mengambil keputusan","Memutar suara","Menggambar sprite","Menghapus backdrop"],
+c:0
+},
+
+{
+q:"Variabel pada Scratch digunakan untuk ...",
+a:["Mengubah kostum","Menyimpan data","Memutar suara","Menghapus sprite"],
+c:1
+},
+
+{
+q:"Contoh penggunaan variabel dalam permainan adalah ...",
+a:["Latar belakang","Skor pemain","Warna sprite","Suara efek"],
+c:1
+},
+
+{
+q:"Blok Change Score by 1 berfungsi untuk ...",
+a:["Mengurangi skor","Menambah skor sebesar 1","Menghapus skor","Menyimpan skor"],
+c:1
+},
+
+{
+q:"Jika pemain mendapatkan koin, variabel yang paling tepat digunakan adalah ...",
+a:["Kostum","Backdrop","Skor","Suara"],
+c:2
+},
+
+{
+q:"Keuntungan menggunakan variabel adalah ...",
+a:["Data dapat berubah selama program berjalan","Program menjadi lebih lambat","Sprite otomatis bergerak","Program langsung selesai"],
+c:0
+},
+
+{
+q:"Kategori Sound digunakan untuk ...",
+a:["Mengatur gerakan","Mengatur suara","Mengatur skor","Mengatur kondisi"],
+c:1
+},
+
+{
+q:"Blok Play Sound Until Done akan ...",
+a:["Menghapus suara","Memutar suara sampai selesai","Mengubah volume menjadi nol","Menghapus sprite"],
+c:1
+},
+
+{
+q:"Dalam game, efek suara digunakan agar ...",
+a:["Program lebih menarik","Program lebih lambat","Program lebih pendek","Program lebih sulit"],
+c:0
+},
+
+{
+q:"Costume digunakan untuk ...",
+a:["Mengubah tampilan sprite","Menghapus sprite","Menyimpan skor","Menambah variabel"],
+c:0
+},
+
+{
+q:"Blok Next Costume digunakan untuk ...",
+a:["Menghapus kostum","Berpindah ke kostum berikutnya","Menambah skor","Memutar suara"],
+c:1
+},
+
+{
+q:"Debugging adalah proses ...",
+a:["Membuat sprite","Mencari dan memperbaiki kesalahan program","Menggambar backdrop","Menyimpan file"],
+c:1
+},
+
+{
+q:"Jika program tidak berjalan sesuai yang diharapkan, langkah pertama adalah ...",
+a:["Mengidentifikasi masalah","Menghapus program","Mengganti komputer","Menambah sprite"],
+c:0
+},
+
+{
+q:"Kesalahan yang membuat hasil program tidak sesuai tujuan disebut ...",
+a:["Sprite","Bug","Backdrop","Loop"],
+c:1
+},
+
+{
+q:"Setelah menemukan bug, tindakan yang tepat adalah ...",
+a:["Membiarkannya","Memperbaikinya","Menghapus proyek","Mematikan komputer"],
+c:1
+},
+
+{
+q:"Mengapa debugging penting dalam pemrograman?",
+a:["Agar program berjalan sesuai tujuan","Agar program lebih panjang","Agar sprite lebih banyak","Agar warna program berubah"],
+c:0
+}
+];
+
+
+let current = 0;
+let score = 0;
+
+loadQuestion();
+
+function loadQuestion(){
+
+document.getElementById("nomor").innerHTML =
+"Soal " + (current+1) + " dari " + quiz.length;
+
+let progress =
+((current+1)/quiz.length)*100;
+
+document.getElementById("progressBar").style.width =
+progress + "%";
+
+document.getElementById("persen").innerHTML =
+Math.round(progress) + "%";
+
+document.getElementById("soal").innerHTML =
+quiz[current].q;
+
+let pilihan = "";
+
+quiz[current].a.forEach((item,index)=>{
+
+pilihan += `
+<label class="option">
+<input type="radio" name="jawab" value="${index}">
+${item}
+</label>
+`;
+
+});
+
+document.getElementById("jawaban").innerHTML = pilihan;
+
+}
+
+function nextQuestion(){
+
+let jawab =
+document.querySelector('input[name="jawab"]:checked');
+
+if(!jawab){
+
+alert("Silakan pilih jawaban terlebih dahulu!");
+return;
+
+}
+
+if(parseInt(jawab.value) === quiz[current].c){
+
+score++;
+
+}
+
+current++;
+
+if(current < quiz.length){
+
+loadQuestion();
+
+}
+else{
+
+let nilai =
+Math.round((score/quiz.length)*100);
+
+let salah =
+quiz.length-score;
+
+document.querySelector(".quiz-card").innerHTML =
+
+`
+<div class="hasil">
+
+<h2>🎉 Kuis Selesai</h2>
+
+<p>Nilai Anda</p>
+
+<h1>${nilai}</h1>
+
+<p>✅ Benar : ${score}</p>
+
+<p>❌ Salah : ${salah}</p>
+
+<br>
+
+<a href="kuis.html" class="btn">
+🔄 Ulangi Kuis
+</a>
+
+<a href="dashboard.html" class="btn">
+🏠 Dashboard
+</a>
+
+</div>
+`;
+
+}
+
+// tampilkan hasil
+
+}
+
+
+
+</script>
+
+</body>
+</html>

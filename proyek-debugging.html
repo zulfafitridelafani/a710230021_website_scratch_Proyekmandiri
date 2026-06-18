@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Proyek 8 - Detektif Bug Scratch</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+.header{
+background:linear-gradient(to right,#ff4d6d,#e63946);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.header h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:25px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2{
+color:#e63946;
+margin-bottom:15px;
+}
+
+.card p,
+.card li{
+line-height:1.8;
+}
+
+.card ul,
+.card ol{
+margin-left:25px;
+}
+
+.langkah{
+background:#fff1f2;
+padding:15px;
+border-left:5px solid #e63946;
+border-radius:10px;
+margin-top:10px;
+}
+
+.info{
+background:#fff1f2;
+border-left:5px solid #e63946;
+}
+
+.btn{
+display:inline-block;
+background:#e63946;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:10px;
+margin-top:15px;
+}
+
+.btn:hover{
+background:#c82333;
+}
+
+textarea{
+width:100%;
+height:120px;
+padding:10px;
+border-radius:10px;
+border:1px solid #ccc;
+margin-top:10px;
+}
+
+input[type=file]{
+margin-top:15px;
+}
+
+.kasus{
+background:#fafafa;
+padding:15px;
+border-radius:10px;
+margin-top:15px;
+border:1px solid #ddd;
+}
+
+.code{
+background:#272822;
+color:#fff;
+padding:15px;
+border-radius:10px;
+font-family:monospace;
+margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<h1>🐞 Proyek 8 : Detektif Bug Scratch</h1>
+
+<p>Mencari, menganalisis, dan memperbaiki kesalahan program Scratch</p>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📖 Deskripsi Proyek</h2>
+
+<p>
+Pada proyek ini kamu akan berperan sebagai seorang Detektif Bug.
+Tugasmu adalah menemukan kesalahan (bug), mencari penyebabnya, kemudian memperbaikinya hingga program berjalan dengan benar.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 Tujuan Pembelajaran</h2>
+
+<ul>
+
+<li>Memahami konsep Debugging.</li>
+
+<li>Mengidentifikasi kesalahan program.</li>
+
+<li>Menganalisis penyebab bug.</li>
+
+<li>Memperbaiki program secara sistematis.</li>
+
+<li>Melatih Computational Thinking.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>📚 Materi yang Diterapkan</h2>
+
+<ul>
+
+<li>Debugging</li>
+
+<li>Computational Thinking</li>
+
+<li>Motion</li>
+
+<li>Events</li>
+
+<li>Conditionals</li>
+
+<li>Variabel</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🔍 Langkah Debugging Terstruktur</h2>
+
+<div class="langkah">
+
+<b>1. Identifikasi Masalah</b>
+
+<p>
+Temukan bagian program yang tidak berjalan sesuai harapan.
+</p>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>2. Analisis Penyebab</b>
+
+<p>
+Cari penyebab utama dari kesalahan program.
+</p>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>3. Perbaiki Program</b>
+
+<p>
+Ubah blok yang salah atau tambahkan blok yang diperlukan.
+</p>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>4. Uji Ulang</b>
+
+<p>
+Jalankan kembali program untuk memastikan bug telah diperbaiki.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>🕵 Kasus 1 : Karakter Tidak Bergerak</h2>
+
+<div class="kasus">
+
+<p><b>Masalah:</b></p>
+
+<div class="code">
+
+When Green Flag Clicked
+
+Say "Halo"
+
+</div>
+
+<p>
+Karakter tidak bergerak ketika program dijalankan.
+</p>
+
+<p>
+Tugas:
+Temukan bug dan tuliskan solusi yang tepat.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>🕵 Kasus 2 : Skor Tidak Bertambah</h2>
+
+<div class="kasus">
+
+<p><b>Masalah:</b></p>
+
+<div class="code">
+
+If Touching Coin
+
+Score = Score
+
+</div>
+
+<p>
+Skor tetap 0 meskipun koin sudah disentuh.
+</p>
+
+<p>
+Tugas:
+Temukan kesalahan dan perbaiki program.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>🕵 Kasus 3 : Lampu Tidak Berubah Warna</h2>
+
+<div class="kasus">
+
+<p><b>Masalah:</b></p>
+
+<div class="code">
+
+When Green Flag Clicked
+
+Switch Costume to Red
+
+</div>
+
+<p>
+Lampu hanya berwarna merah dan tidak berubah.
+</p>
+
+<p>
+Tugas:
+Temukan blok yang kurang.
+</p>
+
+</div>
+
+</div>
+
+<div class="card info">
+
+<h2>✅ Hasil yang Diharapkan</h2>
+
+<ul>
+
+<li>Mampu menemukan bug.</li>
+
+<li>Mampu menjelaskan penyebab bug.</li>
+
+<li>Mampu memperbaiki program.</li>
+
+<li>Mampu menguji ulang program.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🏆 Tantangan Utama</h2>
+
+<p>
+Buat satu proyek Scratch sederhana yang sengaja memiliki bug.
+Kemudian:
+</p>
+
+<ol>
+
+<li>Temukan bug tersebut.</li>
+
+<li>Jelaskan penyebabnya.</li>
+
+<li>Perbaiki program.</li>
+
+<li>Tunjukkan hasil sebelum dan sesudah diperbaiki.</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h2>🧠 Refleksi</h2>
+
+<ol>
+
+<li>Apa yang dimaksud dengan bug?</li>
+
+<li>Mengapa debugging penting?</li>
+
+<li>Kesalahan apa yang paling sulit ditemukan?</li>
+
+<li>Bagaimana cara menemukan bug dengan lebih cepat?</li>
+
+<li>Apa manfaat debugging dalam membuat program?</li>
+
+</ol>
+
+<textarea placeholder="Tuliskan jawaban refleksi di sini..."></textarea>
+
+</div>
+
+<div class="card">
+
+<h2>📸 Bukti Hasil Proyek</h2>
+
+<p>
+Unggah hasil pekerjaan yang telah dibuat.
+</p>
+
+<ul>
+
+<li>Screenshot program sebelum diperbaiki.</li>
+
+<li>Screenshot program setelah diperbaiki.</li>
+
+<li>Screenshot blok Scratch.</li>
+
+<li>Dokumentasi proses debugging.</li>
+
+</ul>
+
+<input type="file">
+
+</div>
+
+<a href="proyek-ct.html" class="btn">
+⬅ Proyek Sebelumnya
+</a>
+
+<a href="proyek-scratch.html" class="btn">
+🏠 Kembali ke Daftar Proyek
+</a>
+
+</div>
+
+</body>
+</html>

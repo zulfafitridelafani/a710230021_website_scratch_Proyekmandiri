@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Proyek Scratch</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+}
+
+.header{
+    background:linear-gradient(to right,#5f2cff,#7f5cff);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.header h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.header p{
+    font-size:20px;
+}
+
+.container{
+    padding:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card i{
+    font-size:65px;
+    margin-bottom:15px;
+    transition:0.3s;
+}
+
+.card:hover i{
+    transform:scale(1.15);
+}
+
+.card h2{
+    margin-bottom:15px;
+    color:#5f2cff;
+    font-size:24px;
+}
+
+.card p{
+    line-height:1.6;
+    margin-bottom:20px;
+    color:#555;
+}
+
+.btn{
+    display:inline-block;
+    background:#5f2cff;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:10px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#4720d6;
+}
+
+/* WARNA ICON */
+
+.blue{
+    color:#4d63ff;
+}
+
+.orange{
+    color:#ff8c42;
+}
+
+.green{
+    color:#2ecc71;
+}
+
+.purple{
+    color:#9b59b6;
+}
+
+.red{
+    color:#ff4d6d;
+}
+
+.yellow{
+    color:#f1c40f;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+    <div class="navbar">
+
+        <a href="dashboard.html">Home</a>
+
+        <a href="materi.html">Materi</a>
+
+        <a href="latihan.html">Latihan</a>
+
+        <a href="kuis.html">Kuis</a>
+
+    </div>
+
+    <h1>Proyek Scratch</h1>
+
+    <p>
+        Pilih proyek yang ingin kamu kerjakan
+    </p>
+
+</div>
+
+<div class="container">
+
+    <!-- PROYEK 1 -->
+
+    <div class="card">
+
+        <i class="fa-solid fa-wand-magic-sparkles purple"></i>
+
+        <h2>Animasi Pertamaku</h2>
+
+        <p>
+            Membuat karakter bergerak, berbicara, dan berganti kostum menggunakan Scratch.
+        </p>
+
+        <a href="proyek-animasi.html" class="btn">
+            Mulai Proyek
+        </a>
+
+    </div>
+
+    <!-- PROYEK 2 -->
+
+    <div class="card">
+
+        <i class="fa-solid fa-car-side orange"></i>
+
+        <h2>Balap Mobil Sederhana</h2>
+
+        <p>
+            Membuat mobil yang dapat bergerak menggunakan tombol panah keyboard.
+        </p>
+
+        <a href="proyek-balap.html" class="btn">
+            Mulai Proyek
+        </a>
+
+    </div>
+
+    <!-- PROYEK 3 -->
+
+    <div class="card">
+
+        <i class="fa-solid fa-traffic-light red"></i>
+
+        <h2>Lampu Lalu Lintas Interaktif</h2>
+
+        <p>
+            Membuat simulasi lampu lalu lintas yang berubah warna secara otomatis.
+        </p>
+
+        <a href="proyek-lampu.html" class="btn">
+            Mulai Proyek
+        </a>
+
+    </div>
+
+    <!-- PROYEK 4 -->
+
+    <div class="card">
+
+        <i class="fa-solid fa-route green"></i>
+
+        <h2>Labirin Pintar</h2>
+
+        <p>
+            Membuat permainan labirin dan menghindari dinding hingga mencapai tujuan.
+        </p>
+
+        <a href="proyek-labirin.html" class="btn">
+            Mulai Proyek
+        </a>
+
+    </div>
+
+    <!-- PROYEK 5 -->
+
+    <div class="card">
+
+        <i class="fa-solid fa-trophy yellow"></i>
+
+        <h2>Penghitung Skor Otomatis</h2>
+
+        <p>
+            Membuat permainan sederhana dengan sistem skor menggunakan variabel.
+        </p>
+
+        <a href="proyek-skor.html" class="btn">
+            Mulai Proyek
+        </a>
+
+    </div>
+
+    <!-- PROYEK 6 -->
+
+    <div class="card">
+
+        <i class="fa-solid fa-music blue"></i>
+
+        <h2>Konser Mini Animasi</h2>
+
+        <p>
+            Membuat karakter bernyanyi dan berganti kostum secara otomatis.
+        </p>
+
+        <a href="proyek-konser.html" class="btn">
+            Mulai Proyek
+        </a>
+
+    </div>
+
+    <!-- PROYEK 7 -->
+
+    <div class="card">
+
+        <i class="fa-solid fa-brain purple"></i>
+
+        <h2>Tantangan Pemecahan Masalah</h2>
+
+        <p>
+            Melatih Computational Thinking melalui penyusunan algoritma sederhana.
+        </p>
+
+        <a href="proyek-ct.html" class="btn">
+            Mulai Proyek
+        </a>
+
+    </div>
+
+    <!-- PROYEK 8 -->
+
+    <div class="card">
+
+        <i class="fa-solid fa-bug red"></i>
+
+        <h2>Detektif Bug Scratch</h2>
+
+        <p>
+            Menemukan dan memperbaiki kesalahan program menggunakan debugging terstruktur.
+        </p>
+
+        <a href="proyek-debugging.html" class="btn">
+            Mulai Proyek
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

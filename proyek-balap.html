@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Proyek 2 - Balap Mobil Sederhana</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+.header{
+background:linear-gradient(to right,#ff8c42,#ff6b35);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.header h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:25px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2{
+color:#ff6b35;
+margin-bottom:15px;
+}
+
+.card p,
+.card li{
+line-height:1.8;
+}
+
+.card ul,
+.card ol{
+margin-left:25px;
+}
+
+.langkah{
+background:#fff4ee;
+padding:15px;
+border-left:5px solid #ff6b35;
+border-radius:10px;
+margin-top:10px;
+}
+
+.gambar{
+height:180px;
+background:#ddd;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:10px;
+margin-top:10px;
+}
+
+.info{
+background:#fff4ee;
+border-left:5px solid #ff6b35;
+}
+
+.btn{
+display:inline-block;
+background:#ff6b35;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:10px;
+margin-top:15px;
+}
+
+.btn:hover{
+background:#e65a28;
+}
+
+iframe{
+width:100%;
+height:450px;
+border:none;
+border-radius:15px;
+}
+
+textarea{
+width:100%;
+height:120px;
+padding:10px;
+border-radius:10px;
+border:1px solid #ccc;
+margin-top:10px;
+}
+
+input[type=file]{
+margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+<h1>🚗 Proyek 2 : Balap Mobil Sederhana</h1>
+
+<p>Membuat mobil yang dapat dikendalikan menggunakan tombol keyboard</p>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📖 Deskripsi Proyek</h2>
+
+<p>
+Pada proyek ini kamu akan membuat permainan balap mobil sederhana.
+Mobil dapat bergerak menggunakan tombol panah pada keyboard.
+Proyek ini melatih penggunaan blok Motion dan Events dalam Scratch.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 Tujuan Pembelajaran</h2>
+
+<ul>
+<li>Menggunakan blok Motion.</li>
+<li>Menggunakan blok Events.</li>
+<li>Membuat kontrol karakter menggunakan keyboard.</li>
+<li>Membuat game sederhana.</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>📚 Materi yang Diterapkan</h2>
+
+<ul>
+<li>Motion (Gerakan)</li>
+<li>Events (Peristiwa)</li>
+<li>Computational Thinking</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🛠 Alat dan Bahan</h2>
+
+<ul>
+<li>Laptop atau komputer.</li>
+<li>Scratch Online atau Scratch Offline.</li>
+<li>Keyboard.</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>📝 Tutorial Pembuatan</h2>
+
+<div class="langkah">
+
+<b>Langkah 1</b>
+
+<p>
+Buka Scratch dan buat proyek baru.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Langkah 1
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 2</b>
+
+<p>
+Hapus sprite kucing lalu tambahkan sprite mobil.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Langkah 2
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 3</b>
+
+<p>
+Tambahkan blok:
+When Right Arrow Key Pressed
+</p>
+
+<div class="gambar">
+Tempat Screenshot Blok Events
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 4</b>
+
+<p>
+Tambahkan blok Motion:
+Move 10 Steps
+</p>
+
+<div class="gambar">
+Tempat Screenshot Blok Motion
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 5</b>
+
+<p>
+Buat kontrol untuk tombol atas, bawah, kiri, dan kanan.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Kontrol Keyboard
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>🎥 Video Tutorial</h2>
+
+<iframe
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<div class="card info">
+
+<h2>✅ Hasil yang Diharapkan</h2>
+
+<ul>
+
+<li>Mobil dapat bergerak ke kanan.</li>
+
+<li>Mobil dapat bergerak ke kiri.</li>
+
+<li>Mobil dapat bergerak ke atas.</li>
+
+<li>Mobil dapat bergerak ke bawah.</li>
+
+<li>Program berjalan tanpa error.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🏆 Tantangan Proyek</h2>
+
+<ol>
+
+<li>Buat lintasan balap sederhana.</li>
+
+<li>Tambahkan garis finish.</li>
+
+<li>Tambahkan background jalan raya.</li>
+
+<li>Tambahkan efek suara kendaraan.</li>
+
+<li>Tambahkan penghitung waktu.</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h2>🐞 Aktivitas Debugging</h2>
+
+<p>
+Jika mobil tidak bergerak, lakukan langkah debugging berikut:
+</p>
+
+<ol>
+
+<li>Periksa apakah blok Events sudah benar.</li>
+
+<li>Periksa tombol keyboard yang digunakan.</li>
+
+<li>Periksa blok Motion.</li>
+
+<li>Pastikan sprite mobil dipilih.</li>
+
+<li>Jalankan kembali program.</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h2>🧠 Refleksi</h2>
+
+<ol>
+
+<li>Apa fungsi blok Motion?</li>
+
+<li>Apa fungsi blok Events?</li>
+
+<li>Bagaimana cara menggerakkan mobil menggunakan keyboard?</li>
+
+<li>Kesalahan apa yang ditemukan saat membuat proyek?</li>
+
+<li>Bagaimana cara memperbaiki kesalahan tersebut?</li>
+
+</ol>
+
+<textarea
+placeholder="Tuliskan jawaban refleksi di sini...">
+</textarea>
+
+</div>
+
+<div class="card">
+
+<h2>📸 Bukti Hasil Proyek</h2>
+
+<p>
+Unggah screenshot hasil proyek yang telah dibuat.
+</p>
+
+<ul>
+
+<li>Screenshot blok program.</li>
+
+<li>Screenshot tampilan game.</li>
+
+<li>Screenshot saat mobil bergerak.</li>
+
+</ul>
+
+<input type="file">
+
+</div>
+
+<a href="proyek-scratch.html" class="btn">
+⬅ Kembali ke Daftar Proyek
+</a>
+
+<a href="proyek-lampu.html" class="btn">
+Proyek Selanjutnya ➜
+</a>
+
+</div>
+
+</body>
+</html>

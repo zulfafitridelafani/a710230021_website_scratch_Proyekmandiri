@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Variabel pada Scratch</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.materi-box{
+    max-width:1000px;
+    margin:40px auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    line-height:1.8;
+}
+
+.materi-box h1{
+    color:#5f2cff;
+    margin-bottom:20px;
+}
+
+.materi-box h2{
+    color:#4d63ff;
+    margin-top:25px;
+    margin-bottom:10px;
+}
+
+.materi-box h3{
+    color:#333;
+    margin-top:20px;
+}
+
+.materi-box ul{
+    margin-left:25px;
+}
+
+.info-box{
+    background:#eef3ff;
+    border-left:5px solid #5f2cff;
+    padding:15px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="materi-box">
+
+<h1>Variabel pada Scratch</h1>
+
+<p>
+Variabel adalah tempat penyimpanan data yang nilainya dapat berubah selama
+program berjalan. Dalam Scratch, variabel digunakan untuk menyimpan informasi
+seperti skor permainan, waktu, jumlah nyawa, level permainan, dan berbagai
+data lainnya yang diperlukan oleh program.
+</p>
+
+<p>
+Variabel dapat diibaratkan seperti sebuah kotak penyimpanan yang digunakan
+untuk menyimpan informasi. Isi dari kotak tersebut dapat berubah sesuai dengan
+kejadian yang terjadi saat program dijalankan.
+</p>
+
+<div class="info-box">
+<b>Tujuan Pembelajaran:</b><br>
+Setelah mempelajari materi ini, siswa diharapkan mampu memahami fungsi
+variabel serta menggunakannya untuk menyimpan dan mengelola data dalam
+program Scratch.
+</div>
+
+<h2>Mengapa Variabel Penting?</h2>
+
+<p>
+Dalam sebuah program, sering kali terdapat data yang harus disimpan dan
+diperbarui secara terus-menerus. Misalnya skor pemain yang bertambah,
+waktu permainan yang berkurang, atau jumlah nyawa yang berubah selama
+permainan berlangsung.
+</p>
+
+<p>
+Tanpa variabel, program tidak dapat mengingat data tersebut sehingga
+banyak fitur dalam animasi maupun permainan tidak dapat berjalan dengan baik.
+</p>
+
+<h2>Fungsi Variabel</h2>
+
+<ul>
+
+<li>Menyimpan skor permainan.</li>
+
+<li>Menyimpan waktu permainan.</li>
+
+<li>Menyimpan jumlah nyawa pemain.</li>
+
+<li>Menyimpan level permainan.</li>
+
+<li>Menyimpan jumlah koin atau poin.</li>
+
+<li>Membantu program melakukan perhitungan.</li>
+
+</ul>
+
+<h2>Contoh Variabel dalam Scratch</h2>
+
+<h3>1. Variabel Skor</h3>
+
+<p>
+Variabel skor digunakan untuk menyimpan jumlah poin yang diperoleh pemain
+selama permainan berlangsung. Setiap kali pemain berhasil mengumpulkan
+koin atau menyelesaikan misi, nilai skor akan bertambah secara otomatis.
+</p>
+
+<p>
+Dengan adanya variabel skor, pemain dapat mengetahui hasil permainan yang
+telah dicapai dan termotivasi untuk memperoleh nilai yang lebih tinggi.
+</p>
+
+<h3>2. Variabel Waktu</h3>
+
+<p>
+Variabel waktu digunakan untuk menghitung durasi permainan. Nilai waktu
+dapat berkurang setiap detik hingga mencapai angka nol.
+</p>
+
+<p>
+Fitur ini sering digunakan dalam permainan yang memiliki batas waktu
+sehingga pemain harus menyelesaikan tugas sebelum waktu habis.
+</p>
+
+<h3>3. Variabel Nyawa</h3>
+
+<p>
+Variabel nyawa digunakan untuk menyimpan jumlah kesempatan bermain yang
+dimiliki pemain. Ketika pemain melakukan kesalahan atau menyentuh musuh,
+jumlah nyawa akan berkurang.
+</p>
+
+<p>
+Jika nilai nyawa mencapai nol, program dapat menampilkan pesan
+"Game Over" dan menghentikan permainan.
+</p>
+
+<h2>Blok-Blok Variabel pada Scratch</h2>
+
+<h3>Set Variable To</h3>
+
+<p>
+Blok ini digunakan untuk memberikan nilai awal pada variabel. Biasanya
+digunakan saat program pertama kali dijalankan agar variabel memiliki
+nilai awal yang sesuai.
+</p>
+
+<p>
+Contohnya, saat permainan dimulai, skor diatur menjadi 0 sehingga semua
+pemain memulai permainan dari nilai yang sama.
+</p>
+
+<h3>Change Variable By</h3>
+
+<p>
+Blok ini digunakan untuk menambah atau mengurangi nilai variabel.
+Perintah ini sangat sering digunakan dalam pembuatan game.
+</p>
+
+<p>
+Sebagai contoh, ketika pemain mendapatkan koin maka skor bertambah 1.
+Jika pemain terkena musuh, nyawa dapat berkurang 1.
+</p>
+
+<h3>Show Variable</h3>
+
+<p>
+Blok ini digunakan untuk menampilkan nilai variabel pada Stage sehingga
+pengguna dapat melihat perubahan nilai secara langsung saat program berjalan.
+</p>
+
+<p>
+Biasanya digunakan untuk menampilkan skor, waktu, dan jumlah nyawa.
+</p>
+
+<h3>Hide Variable</h3>
+
+<p>
+Blok ini digunakan untuk menyembunyikan tampilan variabel dari Stage.
+Variabel tetap dapat digunakan oleh program meskipun tidak terlihat oleh pengguna.
+</p>
+
+<p>
+Blok ini berguna jika data hanya diperlukan oleh sistem program dan tidak
+perlu ditampilkan kepada pemain.
+</p>
+
+<h2>Penerapan Variabel dalam Game</h2>
+
+<p>
+Variabel merupakan salah satu komponen yang paling sering digunakan dalam
+pembuatan game Scratch. Hampir semua permainan membutuhkan variabel untuk
+mengelola informasi yang berubah selama permainan berlangsung.
+</p>
+
+<ul>
+
+<li>Menghitung skor pemain.</li>
+
+<li>Menyimpan jumlah nyawa.</li>
+
+<li>Mengatur waktu permainan.</li>
+
+<li>Menyimpan level permainan.</li>
+
+<li>Menghitung jumlah koin yang dikumpulkan.</li>
+
+</ul>
+
+<p>
+Tanpa variabel, permainan tidak dapat menyimpan informasi penting yang
+dibutuhkan selama permainan berlangsung.
+</p>
+
+<h2>Hubungan Variabel dengan Debugging</h2>
+
+<p>
+Saat menggunakan variabel, terkadang program tidak berjalan sesuai yang
+diharapkan. Misalnya skor tidak bertambah, waktu tidak berkurang, atau
+nyawa tidak berubah ketika pemain terkena musuh.
+</p>
+
+<p>
+Untuk mengatasi masalah tersebut, siswa perlu melakukan debugging dengan
+memeriksa blok yang berhubungan dengan variabel. Melalui proses debugging,
+siswa dapat menemukan kesalahan, memperbaiki program, dan memastikan
+program berjalan sesuai tujuan.
+</p>
+
+<h2>Manfaat Mempelajari Variabel</h2>
+
+<ul>
+
+<li>Memahami cara menyimpan data dalam program.</li>
+
+<li>Melatih kemampuan berpikir logis dan sistematis.</li>
+
+<li>Membantu membuat game dan animasi yang lebih interaktif.</li>
+
+<li>Mengelola informasi yang berubah selama program berjalan.</li>
+
+<li>Meningkatkan kemampuan debugging dan pemecahan masalah.</li>
+
+</ul>
+
+<h2>Kesimpulan</h2>
+
+<p>
+Variabel merupakan tempat penyimpanan data yang nilainya dapat berubah
+selama program berjalan. Dalam Scratch, variabel digunakan untuk menyimpan
+skor, waktu, nyawa, level, dan berbagai informasi penting lainnya. Dengan
+memahami penggunaan variabel, siswa dapat membuat program yang lebih
+interaktif, terstruktur, dan menarik serta mampu mengembangkan kemampuan
+berpikir logis dan pemecahan masalah.
+</p>
+<div style="text-align:center; margin-top:30px;">
+
+<a href="materi.html" class="btn">
+Kembali ke Materi
+</a>
+
+<a href="sound-kostum.html" class="btn">
+Materi Selanjutnya
+</a>
+
+</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Latihan Conditionals</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+.header{
+background:linear-gradient(135deg,#4caf50,#81c784);
+padding:50px;
+text-align:center;
+color:white;
+}
+
+.header h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+color:#4caf50;
+margin-bottom:15px;
+}
+
+.option{
+display:block;
+margin:10px 0;
+cursor:pointer;
+}
+
+.option input{
+margin-right:10px;
+}
+
+.btn{
+display:block;
+margin:30px auto;
+background:#4caf50;
+color:white;
+border:none;
+padding:15px 30px;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#388e3c;
+}
+
+#hasil{
+margin-top:20px;
+text-align:center;
+}
+
+.kembali{
+display:block;
+width:250px;
+margin:20px auto;
+text-align:center;
+padding:12px;
+background:#333;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+.nilai-box{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+<div class="navbar">
+
+    <div class="menu">
+        <a href="dashboard.html">Home</a>
+        <a href="materi.html">Materi</a>
+        <a href="latihan.html">Latihan</a>
+        <a href="kuis.html">Kuis</a>
+    </div>
+
+</div>
+<h1>🌿 Latihan Conditionals</h1>
+
+<p>Jawablah 10 soal berikut dengan benar</p>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+<h3>1. Conditionals digunakan untuk...</h3>
+<label class="option"><input type="radio" name="q1" value="1">Mengambil keputusan berdasarkan kondisi</label>
+<label class="option"><input type="radio" name="q1" value="0">Menggerakkan sprite</label>
+<label class="option"><input type="radio" name="q1" value="0">Memutar suara</label>
+<label class="option"><input type="radio" name="q1" value="0">Mengubah kostum</label>
+</div>
+
+<div class="card">
+<h3>2. Blok If digunakan untuk...</h3>
+<label class="option"><input type="radio" name="q2" value="1">Menjalankan perintah jika syarat terpenuhi</label>
+<label class="option"><input type="radio" name="q2" value="0">Mengulang perintah</label>
+<label class="option"><input type="radio" name="q2" value="0">Menghapus sprite</label>
+<label class="option"><input type="radio" name="q2" value="0">Memutar suara</label>
+</div>
+
+<div class="card">
+<h3>3. Blok If Else digunakan untuk...</h3>
+<label class="option"><input type="radio" name="q3" value="1">Memilih dua kemungkinan aksi</label>
+<label class="option"><input type="radio" name="q3" value="0">Mengulang program</label>
+<label class="option"><input type="radio" name="q3" value="0">Mengubah warna</label>
+<label class="option"><input type="radio" name="q3" value="0">Menghapus variabel</label>
+</div>
+
+<div class="card">
+<h3>4. Jika sprite menyentuh dinding lalu berhenti, menggunakan konsep...</h3>
+<label class="option"><input type="radio" name="q4" value="1">Conditionals</label>
+<label class="option"><input type="radio" name="q4" value="0">Sound</label>
+<label class="option"><input type="radio" name="q4" value="0">Motion</label>
+<label class="option"><input type="radio" name="q4" value="0">Costume</label>
+</div>
+
+<div class="card">
+<h3>5. Kata "If" berarti...</h3>
+<label class="option"><input type="radio" name="q5" value="1">Jika</label>
+<label class="option"><input type="radio" name="q5" value="0">Ulangi</label>
+<label class="option"><input type="radio" name="q5" value="0">Selamanya</label>
+<label class="option"><input type="radio" name="q5" value="0">Tunggu</label>
+</div>
+
+<div class="card">
+<h3>6. Touching Color sering digunakan untuk...</h3>
+<label class="option"><input type="radio" name="q6" value="1">Mengecek tabrakan</label>
+<label class="option"><input type="radio" name="q6" value="0">Mengubah suara</label>
+<label class="option"><input type="radio" name="q6" value="0">Menghapus sprite</label>
+<label class="option"><input type="radio" name="q6" value="0">Menyimpan proyek</label>
+</div>
+
+<div class="card">
+<h3>7. Conditionals membantu program menjadi...</h3>
+<label class="option"><input type="radio" name="q7" value="1">Lebih cerdas dan interaktif</label>
+<label class="option"><input type="radio" name="q7" value="0">Lebih lambat</label>
+<label class="option"><input type="radio" name="q7" value="0">Lebih besar</label>
+<label class="option"><input type="radio" name="q7" value="0">Lebih sederhana</label>
+</div>
+
+<div class="card">
+<h3>8. Contoh kondisi adalah...</h3>
+<label class="option"><input type="radio" name="q8" value="1">Jika skor lebih dari 10</label>
+<label class="option"><input type="radio" name="q8" value="0">Putar 15 derajat</label>
+<label class="option"><input type="radio" name="q8" value="0">Maju 10 langkah</label>
+<label class="option"><input type="radio" name="q8" value="0">Mainkan suara</label>
+</div>
+
+<div class="card">
+<h3>9. If dan If Else berada pada kategori...</h3>
+<label class="option"><input type="radio" name="q9" value="1">Control</label>
+<label class="option"><input type="radio" name="q9" value="0">Motion</label>
+<label class="option"><input type="radio" name="q9" value="0">Events</label>
+<label class="option"><input type="radio" name="q9" value="0">Sound</label>
+</div>
+
+<div class="card">
+<h3>10. Conditionals termasuk konsep...</h3>
+<label class="option"><input type="radio" name="q10" value="1">Percabangan</label>
+<label class="option"><input type="radio" name="q10" value="0">Perulangan</label>
+<label class="option"><input type="radio" name="q10" value="0">Variabel</label>
+<label class="option"><input type="radio" name="q10" value="0">Animasi</label>
+</div>
+
+<button class="btn" onclick="hitungNilai()">
+<i class="fa-solid fa-check"></i> Selesai
+</button>
+
+<div id="hasil"></div>
+
+<a href="latihan.html" class="kembali">
+⬅ Kembali ke Menu Latihan
+</a>
+
+</div>
+
+<script>
+
+function hitungNilai(){
+
+let skor=0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban=document.querySelector('input[name="q'+i+'"]:checked');
+
+if(jawaban){
+skor+=parseInt(jawaban.value);
+}
+
+}
+
+let nilai=skor*10;
+
+let kategori="";
+
+if(nilai>=90){
+kategori="🏆 Sangat Baik";
+}
+else if(nilai>=80){
+kategori="👍 Baik";
+}
+else if(nilai>=70){
+kategori="🙂 Cukup";
+}
+else{
+kategori="📚 Perlu Belajar Lagi";
+}
+
+document.getElementById("hasil").innerHTML=
+'<div class="nilai-box"><h2>Nilai Anda : '+nilai+'</h2><br>'+kategori+'</div>';
+
+}
+
+</script>
+
+</body>
+</html>

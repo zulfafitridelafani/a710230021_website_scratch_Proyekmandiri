@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Proyek 4 - Labirin Pintar</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+.header{
+background:linear-gradient(to right,#2ecc71,#27ae60);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.header h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:25px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2{
+color:#27ae60;
+margin-bottom:15px;
+}
+
+.card p,
+.card li{
+line-height:1.8;
+}
+
+.card ul,
+.card ol{
+margin-left:25px;
+}
+
+.langkah{
+background:#ecfff4;
+padding:15px;
+border-left:5px solid #27ae60;
+border-radius:10px;
+margin-top:10px;
+}
+
+.gambar{
+height:180px;
+background:#ddd;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:10px;
+margin-top:10px;
+}
+
+.info{
+background:#ecfff4;
+border-left:5px solid #27ae60;
+}
+
+.btn{
+display:inline-block;
+background:#27ae60;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:10px;
+margin-top:15px;
+}
+
+.btn:hover{
+background:#1f8a4d;
+}
+
+iframe{
+width:100%;
+height:450px;
+border:none;
+border-radius:15px;
+}
+
+textarea{
+width:100%;
+height:120px;
+padding:10px;
+border-radius:10px;
+border:1px solid #ccc;
+margin-top:10px;
+}
+
+input[type=file]{
+margin-top:15px;
+}
+
+/* Contoh Labirin */
+
+.labirin{
+display:grid;
+grid-template-columns:repeat(8,40px);
+gap:4px;
+justify-content:center;
+margin-top:20px;
+}
+
+.kotak{
+width:40px;
+height:40px;
+}
+
+.dinding{
+background:#333;
+}
+
+.jalan{
+background:#eee;
+}
+
+.start{
+background:#3498db;
+}
+
+.finish{
+background:#f1c40f;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<h1>🏃 Proyek 4 : Labirin Pintar</h1>
+
+<p>Membuat permainan labirin menggunakan Motion dan Conditionals</p>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📖 Deskripsi Proyek</h2>
+
+<p>
+Pada proyek ini kamu akan membuat permainan labirin sederhana.
+Pemain harus mencapai tujuan tanpa menyentuh dinding.
+Jika menyentuh dinding, pemain akan kembali ke posisi awal.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 Tujuan Pembelajaran</h2>
+
+<ul>
+
+<li>Menggunakan Motion untuk menggerakkan karakter.</li>
+
+<li>Menggunakan Conditionals (If).</li>
+
+<li>Membuat permainan sederhana.</li>
+
+<li>Melatih kemampuan pemecahan masalah.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>📚 Materi yang Diterapkan</h2>
+
+<ul>
+
+<li>Motion (Gerakan)</li>
+
+<li>Conditionals (Percabangan)</li>
+
+<li>Computational Thinking</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🛠 Alat dan Bahan</h2>
+
+<ul>
+
+<li>Laptop atau komputer.</li>
+
+<li>Scratch Online atau Offline.</li>
+
+<li>Keyboard.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>📝 Tutorial Pembuatan</h2>
+
+<div class="langkah">
+
+<b>Langkah 1</b>
+
+<p>
+Buka Scratch dan buat proyek baru.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Langkah 1
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 2</b>
+
+<p>
+Buat desain labirin menggunakan warna tertentu.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Labirin
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 3</b>
+
+<p>
+Tambahkan sprite pemain.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Sprite
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 4</b>
+
+<p>
+Tambahkan kontrol keyboard menggunakan Motion.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Motion
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 5</b>
+
+<p>
+Gunakan blok If Touching Color untuk mendeteksi dinding.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Conditionals
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>🎥 Video Tutorial</h2>
+
+<iframe
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<div class="card">
+
+<h2>🗺 Contoh Labirin</h2>
+
+<div class="labirin">
+
+<div class="kotak start"></div>
+<div class="kotak jalan"></div>
+<div class="kotak jalan"></div>
+<div class="kotak dinding"></div>
+<div class="kotak jalan"></div>
+<div class="kotak jalan"></div>
+<div class="kotak jalan"></div>
+<div class="kotak finish"></div>
+
+</div>
+
+<p style="text-align:center;margin-top:15px;">
+🔵 Start &nbsp;&nbsp; 🟨 Finish
+</p>
+
+</div>
+
+<div class="card info">
+
+<h2>✅ Hasil yang Diharapkan</h2>
+
+<ul>
+
+<li>Pemain dapat bergerak menggunakan keyboard.</li>
+
+<li>Pemain tidak boleh melewati dinding.</li>
+
+<li>Jika menyentuh dinding kembali ke awal.</li>
+
+<li>Pemain dapat mencapai garis finish.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🏆 Tantangan Proyek</h2>
+
+<ol>
+
+<li>Tambahkan level kedua yang lebih sulit.</li>
+
+<li>Tambahkan penghitung waktu.</li>
+
+<li>Tambahkan efek suara saat menang.</li>
+
+<li>Tambahkan pesan "Selamat Anda Menang".</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h2>🐞 Aktivitas Debugging</h2>
+
+<ol>
+
+<li>Periksa apakah karakter bisa bergerak.</li>
+
+<li>Periksa warna dinding yang digunakan.</li>
+
+<li>Periksa blok If Touching Color.</li>
+
+<li>Periksa posisi awal pemain.</li>
+
+<li>Uji ulang permainan.</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h2>🧠 Refleksi</h2>
+
+<ol>
+
+<li>Apa fungsi Conditionals dalam proyek ini?</li>
+
+<li>Mengapa pemain harus kembali ke awal saat menyentuh dinding?</li>
+
+<li>Bagaimana cara mendeteksi kemenangan?</li>
+
+<li>Kesalahan apa yang ditemukan saat membuat proyek?</li>
+
+<li>Bagaimana cara memperbaikinya?</li>
+
+</ol>
+
+<textarea placeholder="Tuliskan jawaban refleksi di sini..."></textarea>
+
+</div>
+
+<div class="card">
+
+<h2>📸 Bukti Hasil Proyek</h2>
+
+<p>
+Unggah screenshot hasil proyek yang telah dibuat.
+</p>
+
+<ul>
+
+<li>Screenshot blok program.</li>
+
+<li>Screenshot tampilan labirin.</li>
+
+<li>Screenshot saat karakter mencapai finish.</li>
+
+</ul>
+
+<input type="file">
+
+</div>
+
+<a href="proyek-lampu.html" class="btn">
+⬅ Proyek Sebelumnya
+</a>
+
+<a href="proyek-skor.html" class="btn">
+Proyek Selanjutnya ➜
+</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Proyek 7 - Tantangan Pemecahan Masalah</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+.header{
+background:linear-gradient(to right,#8e44ad,#5f2cff);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.header h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:25px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2{
+color:#8e44ad;
+margin-bottom:15px;
+}
+
+.card p,
+.card li{
+line-height:1.8;
+}
+
+.card ul,
+.card ol{
+margin-left:25px;
+}
+
+.langkah{
+background:#f7edff;
+padding:15px;
+border-left:5px solid #8e44ad;
+border-radius:10px;
+margin-top:10px;
+}
+
+.gambar{
+height:180px;
+background:#ddd;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:10px;
+margin-top:10px;
+}
+
+.info{
+background:#f7edff;
+border-left:5px solid #8e44ad;
+}
+
+.btn{
+display:inline-block;
+background:#8e44ad;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:10px;
+margin-top:15px;
+}
+
+.btn:hover{
+background:#6c3483;
+}
+
+iframe{
+width:100%;
+height:450px;
+border:none;
+border-radius:15px;
+}
+
+textarea{
+width:100%;
+height:120px;
+padding:10px;
+border-radius:10px;
+border:1px solid #ccc;
+margin-top:10px;
+}
+
+input[type=file]{
+margin-top:15px;
+}
+
+.ct-box{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+margin-top:20px;
+}
+
+.ct-item{
+background:#f7edff;
+padding:15px;
+border-radius:10px;
+text-align:center;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+<h1>🧠 Proyek 7 : Tantangan Pemecahan Masalah</h1>
+
+<p>Menerapkan Computational Thinking dalam menyelesaikan masalah menggunakan Scratch</p>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📖 Deskripsi Proyek</h2>
+
+<p>
+Pada proyek ini kamu akan belajar menyelesaikan masalah menggunakan Computational Thinking.
+Sebelum membuat program di Scratch, kamu harus menganalisis masalah dan menyusun langkah penyelesaiannya terlebih dahulu.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 Tujuan Pembelajaran</h2>
+
+<ul>
+
+<li>Memahami konsep Computational Thinking.</li>
+
+<li>Mengidentifikasi masalah dan solusi.</li>
+
+<li>Menyusun algoritma sederhana.</li>
+
+<li>Mengimplementasikan algoritma ke Scratch.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>📚 Materi yang Diterapkan</h2>
+
+<ul>
+
+<li>Computational Thinking</li>
+
+<li>Events</li>
+
+<li>Motion</li>
+
+<li>Conditionals</li>
+
+<li>Loops</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🧩 Komponen Computational Thinking</h2>
+
+<div class="ct-box">
+
+<div class="ct-item">
+Decomposition
+</div>
+
+<div class="ct-item">
+Pattern Recognition
+</div>
+
+<div class="ct-item">
+Abstraction
+</div>
+
+<div class="ct-item">
+Algorithmic Thinking
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>📝 Studi Kasus</h2>
+
+<p>
+Bayangkan kamu ingin membuat program "Rutinitas Berangkat Sekolah".
+</p>
+
+<p>
+Program harus menampilkan urutan kegiatan:
+</p>
+
+<ol>
+
+<li>Bangun Tidur</li>
+
+<li>Mandi</li>
+
+<li>Sarapan</li>
+
+<li>Berangkat Sekolah</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h2>🛠 Tutorial Penyelesaian</h2>
+
+<div class="langkah">
+
+<b>Langkah 1 - Decomposition</b>
+
+<p>
+Pecah masalah menjadi beberapa langkah kecil.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Analisis Masalah
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 2 - Pattern Recognition</b>
+
+<p>
+Cari pola dari kegiatan yang dilakukan setiap hari.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Pola
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 3 - Abstraction</b>
+
+<p>
+Ambil informasi penting saja dan abaikan yang tidak diperlukan.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Abstraction
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 4 - Algorithmic Thinking</b>
+
+<p>
+Susun langkah-langkah menjadi algoritma yang runtut.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Algoritma
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>🎥 Video Tutorial</h2>
+
+<iframe
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<div class="card info">
+
+<h2>✅ Hasil yang Diharapkan</h2>
+
+<ul>
+
+<li>Siswa mampu memecah masalah menjadi bagian kecil.</li>
+
+<li>Siswa mampu menemukan pola.</li>
+
+<li>Siswa mampu menyusun algoritma.</li>
+
+<li>Siswa mampu membuat program sederhana di Scratch.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🏆 Tantangan Proyek</h2>
+
+<p>
+Buat algoritma untuk salah satu aktivitas berikut:
+</p>
+
+<ul>
+
+<li>Membuat mie instan.</li>
+
+<li>Mencuci tangan.</li>
+
+<li>Pergi ke sekolah.</li>
+
+<li>Bermain sepak bola.</li>
+
+</ul>
+
+<p>
+Kemudian implementasikan algoritma tersebut ke dalam Scratch menggunakan sprite dan dialog.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🐞 Aktivitas Debugging</h2>
+
+<ol>
+
+<li>Periksa apakah urutan langkah sudah benar.</li>
+
+<li>Periksa apakah ada langkah yang terlewat.</li>
+
+<li>Periksa apakah algoritma dapat dijalankan.</li>
+
+<li>Perbaiki urutan yang salah.</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h2>🧠 Refleksi</h2>
+
+<ol>
+
+<li>Apa yang dimaksud dengan Computational Thinking?</li>
+
+<li>Mengapa masalah perlu dipecah menjadi bagian kecil?</li>
+
+<li>Apa manfaat algoritma?</li>
+
+<li>Kesulitan apa yang kamu alami saat menyusun algoritma?</li>
+
+<li>Bagaimana cara memperbaiki kesalahan dalam algoritma?</li>
+
+</ol>
+
+<textarea placeholder="Tuliskan jawaban refleksi di sini..."></textarea>
+
+</div>
+
+<div class="card">
+
+<h2>📸 Bukti Hasil Proyek</h2>
+
+<p>
+Unggah hasil pekerjaan yang telah dibuat.
+</p>
+
+<ul>
+
+<li>Screenshot algoritma.</li>
+
+<li>Screenshot blok Scratch.</li>
+
+<li>Screenshot hasil program.</li>
+
+</ul>
+
+<input type="file">
+
+</div>
+
+<a href="proyek-konser.html" class="btn">
+⬅ Proyek Sebelumnya
+</a>
+
+<a href="proyek-debugging.html" class="btn">
+Proyek Selanjutnya ➜
+</a>
+
+</div>
+
+</body>
+</html>

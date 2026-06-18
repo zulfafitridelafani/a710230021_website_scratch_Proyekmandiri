@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Materi Scratch</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+}
+
+/* HEADER */
+
+.header{
+
+    background:linear-gradient(to right,#5f2cff,#7f5cff);
+
+    color:white;
+
+    position:relative;
+
+    padding:40px;
+
+    height:230px;
+
+}
+
+/* MENU KIRI */
+
+.navbar{
+
+    position:absolute;
+
+    top:25px;
+
+    right:40px;
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+/* MENU */
+
+.navbar a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+}
+
+.navbar a:hover{
+
+    color:yellow;
+
+}
+
+/* JUDUL */
+
+.judul{
+
+    text-align:center;
+
+    margin-top:70px;
+
+}
+
+.judul h1{
+
+    font-size:55px;
+
+    margin-bottom:15px;
+
+}
+
+.judul p{
+
+    font-size:20px;
+
+}
+
+/* CONTAINER */
+
+.container{
+
+    padding:40px;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+/* CARD */
+
+.card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px 20px;
+
+    text-align:center;
+
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+
+    transition:0.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card i{
+
+    font-size:70px;
+
+    margin-bottom:20px;
+
+}
+
+/* WARNA ICON */
+
+.blue{
+    color:#4d63ff;
+}
+
+.orange{
+    color:#ff8c42;
+}
+
+.green{
+    color:#2ecc71;
+}
+
+.purple{
+    color:#9b59b6;
+}
+
+.red{
+    color:#ff4d6d;
+}
+
+.yellow{
+    color:#f1c40f;
+}
+
+/* TITLE */
+
+.card h3{
+
+    margin-bottom:20px;
+
+    font-size:28px;
+
+}
+
+/* BUTTON */
+
+.btn{
+
+    display:inline-block;
+
+    background:#5865f2;
+
+    color:white;
+
+    padding:12px 28px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    transition:0.3s;
+
+}
+
+.btn:hover{
+
+    background:#3d4be0;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<div class="header">
+
+    <!-- MENU -->
+
+    <div class="navbar">
+
+        <a href="dashboard.html">Home</a>
+
+        <a href="materi.html">Materi</a>
+
+        <a href="latihan.html">Latihan</a>
+
+        <a href="kuis.html">Kuis</a>
+
+    </div>
+
+    <!-- JUDUL -->
+
+    <div class="judul">
+
+        <h1>Materi Pembelajaran Scratch</h1>
+
+        <p>
+            Pilih materi yang ingin dipelajari
+        </p>
+
+    </div>
+
+</div>
+
+<!-- MATERI -->
+
+<div class="container">
+
+    <div class="card">
+        <i class="fa-solid fa-code blue"></i>
+        <h3>Pengenalan Scratch</h3>
+        <a href="pengenalan-scratch.html" class="btn">Mulai</a>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-desktop green"></i>
+        <h3>Pengenalan Antarmuka</h3>
+        <a href="antarmuka.html" class="btn">Mulai</a>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-arrows-left-right orange"></i>
+        <h3>Motion</h3>
+        <a href="motion.html" class="btn">Mulai</a>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-bolt yellow"></i>
+        <h3>Events</h3>
+        <a href="events.html" class="btn">Mulai</a>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-repeat blue"></i>
+        <h3>Loops</h3>
+        <a href="loops.html" class="btn">Mulai</a>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-code-branch green"></i>
+        <h3>Conditionals</h3>
+        <a href="conditionals.html" class="btn">Mulai</a>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-database purple"></i>
+        <h3>Variabel</h3>
+        <a href="variabel.html" class="btn">Mulai</a>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-music red"></i>
+        <h3>Sound dan Kostum</h3>
+        <a href="sound-kostum.html" class="btn">Mulai</a>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-brain purple"></i>
+        <h3>Computational Thinking</h3>
+        <a href="computational-thinking.html" class="btn">Mulai</a>
+    </div>
+
+    <div class="card">
+        <i class="fa-solid fa-bug red"></i>
+        <h3>Debugging</h3>
+        <a href="debugging.html" class="btn">Mulai</a>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Events (Peristiwa)</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.materi-box{
+    max-width:1000px;
+    margin:40px auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    line-height:1.8;
+}
+
+.materi-box h1{
+    color:#5f2cff;
+    margin-bottom:20px;
+}
+
+.materi-box h2{
+    color:#4d63ff;
+    margin-top:25px;
+    margin-bottom:10px;
+}
+
+.materi-box ul{
+    margin-left:25px;
+}
+
+.info-box{
+    background:#eef3ff;
+    border-left:5px solid #5f2cff;
+    padding:15px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="materi-box">
+
+<h1>Events (Peristiwa) pada Scratch</h1>
+
+<p>
+Events atau Peristiwa merupakan salah satu kategori blok dalam Scratch yang
+berfungsi sebagai pemicu untuk menjalankan suatu program berdasarkan kejadian
+tertentu. Blok Events membantu Scratch mengetahui kapan sebuah perintah harus
+dijalankan. Tanpa adanya blok Events, program tidak akan dapat berjalan karena
+tidak memiliki instruksi kapan harus dimulai.
+</p>
+
+<p>
+Dalam kehidupan sehari-hari, peristiwa dapat diibaratkan sebagai suatu tindakan
+yang memicu respons tertentu. Misalnya, ketika seseorang menekan saklar lampu,
+maka lampu akan menyala. Konsep yang sama juga digunakan dalam Scratch.
+Ketika suatu kejadian terjadi, seperti tombol keyboard ditekan atau sprite
+diklik, maka Scratch akan menjalankan perintah yang telah dibuat oleh pengguna.
+</p>
+
+<div class="info-box">
+<b>Tujuan Pembelajaran:</b><br>
+Setelah mempelajari materi ini, siswa diharapkan mampu memahami fungsi blok
+Events serta menggunakannya untuk membuat program yang interaktif.
+</div>
+
+<h2>Fungsi Events</h2>
+
+<p>
+Blok Events memiliki peran penting dalam pembuatan program Scratch. Events
+digunakan untuk memulai jalannya program, menghubungkan tindakan pengguna
+dengan program, serta mengatur komunikasi antar sprite dalam suatu proyek.
+</p>
+
+<ul>
+<li>Memulai jalannya program.</li>
+<li>Membuat program menjadi interaktif.</li>
+<li>Menghubungkan tindakan pengguna dengan program.</li>
+<li>Mengatur komunikasi antar sprite.</li>
+<li>Mengontrol kapan suatu perintah dijalankan.</li>
+</ul>
+
+<h2>Jenis-Jenis Blok Events</h2>
+
+<h3>1. When Green Flag Clicked</h3>
+
+<p>
+Blok ini digunakan untuk menjalankan program ketika tombol bendera hijau
+diklik. Blok ini merupakan blok Events yang paling sering digunakan karena
+biasanya menjadi awal dari sebuah program Scratch.
+</p>
+
+<p>
+Ketika tombol bendera hijau ditekan, Scratch akan menjalankan seluruh blok
+perintah yang terhubung dengan blok tersebut. Oleh karena itu, hampir semua
+proyek Scratch diawali dengan blok ini sebagai titik awal jalannya program.
+</p>
+
+<h3>2. When This Sprite Clicked</h3>
+
+<p>
+Blok ini digunakan untuk menjalankan program ketika sprite tertentu diklik
+oleh pengguna menggunakan mouse. Dengan blok ini, sprite dapat memberikan
+respons terhadap tindakan pengguna sehingga proyek menjadi lebih interaktif.
+</p>
+
+<p>
+Contohnya, sprite dapat berbicara, mengubah kostum, atau menjalankan animasi
+ketika diklik oleh pengguna.
+</p>
+
+<h3>3. When Key Pressed</h3>
+
+<p>
+Blok ini digunakan untuk menjalankan program ketika tombol tertentu pada
+keyboard ditekan. Pengguna dapat memilih tombol panah, spasi, atau huruf
+tertentu sesuai kebutuhan program.
+</p>
+
+<p>
+Blok ini sangat sering digunakan dalam pembuatan permainan karena memungkinkan
+pemain mengontrol karakter menggunakan keyboard.
+</p>
+
+<h3>4. Broadcast</h3>
+
+<p>
+Broadcast digunakan untuk mengirim pesan kepada sprite lain yang ada dalam
+proyek Scratch. Melalui Broadcast, berbagai sprite dapat saling berkomunikasi
+dan bekerja sama menjalankan program.
+</p>
+
+<p>
+Contohnya, ketika pemain menyelesaikan suatu level, sprite utama dapat
+mengirim pesan kepada sprite lain untuk menampilkan pesan kemenangan atau
+memulai level berikutnya.
+</p>
+
+<h3>5. When I Receive</h3>
+
+<p>
+Blok ini digunakan untuk menerima pesan yang dikirim melalui Broadcast.
+Setelah pesan diterima, sprite akan menjalankan perintah yang telah ditentukan.
+</p>
+
+<p>
+Blok ini membantu berbagai bagian program bekerja secara terkoordinasi sehingga
+proyek menjadi lebih terstruktur dan mudah dikelola.
+</p>
+
+<h2>Contoh Penggunaan Events</h2>
+
+<p>
+Misalnya, pengguna ingin membuat sprite bergerak ketika bendera hijau diklik.
+Maka blok <b>When Green Flag Clicked</b> dapat dihubungkan dengan blok Motion
+seperti <b>Move 10 Steps</b>. Saat tombol bendera hijau ditekan, sprite akan
+langsung bergerak sesuai perintah yang diberikan.
+</p>
+
+<p>
+Contoh lainnya adalah membuat karakter bergerak menggunakan keyboard. Dengan
+menggunakan blok <b>When Key Pressed</b>, pengguna dapat mengontrol karakter
+secara langsung saat permainan berlangsung.
+</p>
+
+<h2>Events dalam Animasi dan Game</h2>
+
+<p>
+Dalam animasi, Events digunakan untuk mengatur kapan suatu gerakan atau tindakan
+dilakukan. Misalnya karakter mulai berjalan ketika program dijalankan atau
+berbicara ketika diklik.
+</p>
+
+<p>
+Dalam permainan, Events digunakan untuk mengontrol karakter, menampilkan skor,
+mengaktifkan level baru, serta menampilkan pesan menang atau kalah. Tanpa
+Events, permainan tidak dapat merespons tindakan pemain.
+</p>
+
+<h2>Hubungan Events dengan Debugging</h2>
+
+<p>
+Saat membuat program menggunakan Events, terkadang terjadi kesalahan sehingga
+program tidak berjalan sesuai yang diharapkan. Misalnya sprite tidak bergerak
+ketika tombol ditekan atau tidak merespons saat diklik.
+</p>
+
+<p>
+Beberapa penyebab yang sering terjadi antara lain tidak menambahkan blok
+Events, salah memilih tombol keyboard, atau Broadcast tidak terhubung dengan
+blok penerima. Untuk mengatasi masalah tersebut diperlukan proses debugging
+agar program dapat berjalan dengan baik.
+</p>
+
+<h2>Kesimpulan</h2>
+
+<p>
+Events merupakan kategori blok dalam Scratch yang berfungsi sebagai pemicu
+untuk menjalankan program berdasarkan kejadian tertentu. Dengan menggunakan
+Events, pengguna dapat membuat animasi dan permainan yang lebih interaktif
+serta melatih kemampuan berpikir logis dan pemecahan masalah dalam proses
+pembelajaran pemrograman.
+</p>
+<div style="text-align:center; margin-top:30px;">
+
+<a href="materi.html" class="btn">
+Kembali ke Materi
+</a>
+
+<a href="loops.html" class="btn">
+Materi Selanjutnya
+</a>
+
+</div>
+</div>
+
+</body>
+</html>

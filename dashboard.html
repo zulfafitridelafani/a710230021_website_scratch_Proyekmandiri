@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Scratch Learning</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#eef2ff;
+}
+
+/* HEADER */
+
+.header{
+
+    background:linear-gradient(to right,#5f2cff,#7f5cff);
+
+    padding:50px;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.header h1{
+
+    font-size:55px;
+
+    margin-bottom:15px;
+
+}
+
+.header p{
+
+    font-size:20px;
+
+}
+
+/* NAVBAR */
+
+.navbar{
+
+    background:white;
+
+    padding:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+
+}
+
+.navbar a{
+
+    text-decoration:none;
+
+    color:#333;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+}
+
+.navbar a:hover{
+
+    color:#5f2cff;
+
+}
+
+/* DASHBOARD */
+
+.container{
+
+    padding:50px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+
+}
+
+/* CARD */
+
+.card{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:0.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+/* ICON */
+
+.icon{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.icon i{
+
+    font-size:45px;
+
+    color:white;
+
+}
+
+/* WARNA */
+
+.blue{
+    background:#4d63ff;
+}
+
+.orange{
+    background:#ff8c42;
+}
+
+.green{
+    background:#2ecc71;
+}
+
+.purple{
+    background:#9b59b6;
+}
+
+.red{
+    background:#ff4d6d;
+}
+
+.yellow{
+    background:#f1c40f;
+}
+
+/* TITLE */
+
+.card h2{
+
+    margin-bottom:15px;
+
+    font-size:32px;
+
+}
+
+/* TEXT */
+
+.card p{
+
+    color:#555;
+
+    line-height:1.7;
+
+    margin-bottom:25px;
+
+}
+
+/* BUTTON */
+
+.btn{
+
+    display:inline-block;
+
+    background:#5f2cff;
+
+    color:white;
+
+    padding:12px 28px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    transition:0.3s;
+
+}
+
+.btn:hover{
+
+    background:#4520d9;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<div class="header">
+
+    <h1>Scratch Learning Dashboard</h1>
+
+    <p>
+        Belajar Scratch dan Computational Thinking lebih interaktif
+    </p>
+
+</div>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+    <a href="dashboard.html">Home</a>
+
+    <a href="materi.html">Materi</a>
+
+    <a href="latihan.html">Latihan</a>
+
+    <a href="kuis.html">Kuis</a>
+
+    <a href="petunjuk.html">Petunjuk</a>
+
+    <a href="tentang.html">Tentang</a>
+
+</div>
+
+<!-- DASHBOARD -->
+
+<div class="container">
+
+    <!-- CARD 1 -->
+
+    <div class="card">
+
+        <div class="icon blue">
+
+            <i class="fa-solid fa-book"></i>
+
+        </div>
+
+        <h2>Materi</h2>
+
+        <p>
+            Pelajari dasar Scratch, block programming, debugging, dan computational thinking.
+        </p>
+
+        <a href="materi.html" class="btn">
+            Mulai Belajar
+        </a>
+
+    </div>
+
+
+    <!-- CARD 2 -->
+
+<div class="card">
+
+    <div class="icon orange">
+
+        <i class="fa-solid fa-gamepad"></i>
+
+    </div>
+
+    <h2>Proyek Scratch</h2>
+
+    <p>
+        Buat animasi atau game sederhana menggunakan Scratch dan terapkan langkah debugging terstruktur untuk melatih computational thinking.
+    </p>
+
+    <a href="proyek-scratch.html" class="btn">
+        Mulai Proyek
+    </a>
+
+</div>
+
+    <!-- CARD 3 -->
+
+    <div class="card">
+
+        <div class="icon green">
+
+            <i class="fa-solid fa-circle-play"></i>
+
+        </div>
+
+        <h2>Video</h2>
+
+        <p>
+            Tonton video tutorial Scratch dan computational thinking.
+        </p>
+
+        <a href="video.html" class="btn">
+            Tonton Video
+        </a>
+
+    </div>
+
+    <!-- CARD 4 -->
+
+    <div class="card">
+
+        <div class="icon purple">
+
+            <i class="fa-solid fa-pen"></i>
+
+        </div>
+
+        <h2>Latihan</h2>
+
+        <p>
+            Kerjakan latihan coding dan problem solving untuk meningkatkan kemampuan.
+        </p>
+
+        <a href="latihan.html" class="btn">
+            Kerjakan
+        </a>
+
+    </div>
+
+    <!-- CARD 5 -->
+
+    <div class="card">
+
+        <div class="icon red">
+
+            <i class="fa-solid fa-trophy"></i>
+
+        </div>
+
+        <h2>Kuis</h2>
+
+        <p>
+            Uji kemampuanmu melalui kuis pembelajaran interaktif.
+        </p>
+
+        <a href="kuis.html" class="btn">
+            Mulai Kuis
+        </a>
+
+    </div>
+
+    <!-- CARD 6 -->
+
+    <div class="card">
+
+        <div class="icon yellow">
+
+            <i class="fa-solid fa-circle-info"></i>
+
+        </div>
+
+        <h2>Petunjuk</h2>
+
+        <p>
+            Baca panduan penggunaan website pembelajaran Scratch Learning.
+        </p>
+
+        <a href="petunjuk.html" class="btn">
+            Lihat Petunjuk
+        </a>
+
+    </div>
+
+    <!-- CARD 7 -->
+
+    <div class="card">
+
+        <div class="icon blue">
+
+            <i class="fa-solid fa-address-card"></i>
+
+        </div>
+
+        <h2>Tentang</h2>
+
+        <p>
+            Informasi mengenai media pembelajaran Scratch, tujuan, fitur, dan profil pengembang.
+        </p>
+
+        <a href="tentang.html" class="btn">
+            Lihat Tentang
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html>

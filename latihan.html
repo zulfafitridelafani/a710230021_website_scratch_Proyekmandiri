@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Latihan Scratch</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+/* HEADER */
+
+.header{
+background:linear-gradient(135deg,#5f2cff,#7b61ff);
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+.header h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.header p{
+font-size:18px;
+opacity:0.9;
+}
+
+/* CONTAINER */
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:50px 30px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+/* CARD */
+
+.card{
+padding:30px;
+border-radius:20px;
+text-align:center;
+color:white;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card i{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.card h2{
+margin-bottom:15px;
+font-size:24px;
+}
+
+.card span{
+display:block;
+line-height:1.7;
+margin-bottom:25px;
+font-size:15px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:white;
+color:#333;
+text-decoration:none;
+border-radius:12px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#f1f1f1;
+transform:scale(1.05);
+}
+
+/* WARNA TIAP CARD */
+
+.scratch{
+background:linear-gradient(135deg,#ff9800,#ff5722);
+}
+
+.ct{
+background:linear-gradient(135deg,#7b1fa2,#ba68c8);
+}
+
+.motion{
+background:linear-gradient(135deg,#2196f3,#64b5f6);
+}
+
+.events{
+background:linear-gradient(135deg,#f44336,#ff8a80);
+}
+
+.loops{
+background:linear-gradient(135deg,#009688,#4db6ac);
+}
+
+.condition{
+background:linear-gradient(135deg,#4caf50,#81c784);
+}
+
+.variabel{
+background:linear-gradient(135deg,#3f51b5,#7986cb);
+}
+
+.sound{
+background:linear-gradient(135deg,#e91e63,#f48fb1);
+}
+
+.debug{
+background:linear-gradient(135deg,#607d8b,#90a4ae);
+}
+
+/* FOOTER */
+
+footer{
+background:#2d2d2d;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+    <a href="dashboard.html">Home</a>
+
+    <a href="materi.html">Materi</a>
+
+    <a href="latihan.html">Latihan</a>
+
+    <a href="kuis.html">Kuis</a>
+
+</div>
+<h1>📝 Latihan Scratch</h1>
+
+<p>
+Pilih materi latihan yang ingin kamu kerjakan dan tingkatkan kemampuan pemrogramanmu!
+</p>
+
+</div>
+
+<div class="container">
+
+<!-- PENGENALAN SCRATCH -->
+
+<div class="card scratch">
+
+<i class="fa-solid fa-laptop-code"></i>
+
+<h2>Pengenalan Scratch</h2>
+
+<span>
+🚀 Kenali dasar-dasar Scratch dan mulai perjalananmu sebagai programmer muda.
+</span>
+
+<a href="latihan-pengenalan.html" class="btn">
+Kerjakan
+</a>
+
+</div>
+
+<!-- COMPUTATIONAL THINKING -->
+
+<div class="card ct">
+
+<i class="fa-solid fa-brain"></i>
+
+<h2>Computational Thinking</h2>
+
+<span>
+🧠 Latih kemampuan berpikir logis dan sistematis dalam menyelesaikan masalah.
+</span>
+
+<a href="latihan-ct.html" class="btn">
+Kerjakan
+</a>
+
+</div>
+
+<!-- MOTION -->
+
+<div class="card motion">
+
+<i class="fa-solid fa-person-running"></i>
+
+<h2>Motion</h2>
+
+<span>
+➡️ Pelajari cara menggerakkan sprite dan membuat animasi yang menarik.
+</span>
+
+<a href="latihan-motion.html" class="btn">
+Kerjakan
+</a>
+
+</div>
+
+<!-- EVENTS -->
+
+<div class="card events">
+
+<i class="fa-solid fa-bolt"></i>
+
+<h2>Events</h2>
+
+<span>
+⚡ Buat program merespons klik, tombol keyboard, dan berbagai peristiwa.
+</span>
+
+<a href="latihan-events.html" class="btn">
+Kerjakan
+</a>
+
+</div>
+
+<!-- LOOPS -->
+
+<div class="card loops">
+
+<i class="fa-solid fa-repeat"></i>
+
+<h2>Loops</h2>
+
+<span>
+🔄 Jalankan perintah berulang secara otomatis dengan lebih efisien.
+</span>
+
+<a href="latihan-loops.html" class="btn">
+Kerjakan
+</a>
+
+</div>
+
+<!-- CONDITIONALS -->
+
+<div class="card condition">
+
+<i class="fa-solid fa-code-branch"></i>
+
+<h2>Conditionals</h2>
+
+<span>
+🌿 Ajarkan program untuk mengambil keputusan berdasarkan kondisi tertentu.
+</span>
+
+<a href="latihan-conditionals.html" class="btn">
+Kerjakan
+</a>
+
+</div>
+
+<!-- VARIABEL -->
+
+<div class="card variabel">
+
+<i class="fa-solid fa-chart-column"></i>
+
+<h2>Variabel</h2>
+
+<span>
+📊 Simpan data, hitung skor, dan buat permainan lebih interaktif.
+</span>
+
+<a href="latihan-variabel.html" class="btn">
+Kerjakan
+</a>
+
+</div>
+
+<!-- SOUND -->
+
+<div class="card sound">
+
+<i class="fa-solid fa-music"></i>
+
+<h2>Sound & Kostum</h2>
+
+<span>
+🎵 Tambahkan suara dan kostum untuk membuat animasi lebih hidup.
+</span>
+
+<a href="latihan-sound.html" class="btn">
+Kerjakan
+</a>
+
+</div>
+
+<!-- DEBUGGING -->
+
+<div class="card debug">
+
+<i class="fa-solid fa-bug"></i>
+
+<h2>Debugging</h2>
+
+<span>
+🐞 Temukan, analisis, dan perbaiki kesalahan program seperti programmer profesional.
+</span>
+
+<a href="latihan-debugging.html" class="btn">
+Kerjakan
+</a>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+© 2025 Scratch Learning | Media Pembelajaran Scratch Berbasis Computational Thinking dan Debugging Terstruktur
+</p>
+
+</footer>
+
+</body>
+</html>

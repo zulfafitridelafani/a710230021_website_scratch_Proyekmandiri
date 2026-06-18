@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Proyek 5 - Penghitung Skor Otomatis</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+.header{
+background:linear-gradient(to right,#f1c40f,#f39c12);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.header h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:25px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2{
+color:#f39c12;
+margin-bottom:15px;
+}
+
+.card p,
+.card li{
+line-height:1.8;
+}
+
+.card ul,
+.card ol{
+margin-left:25px;
+}
+
+.langkah{
+background:#fff8e6;
+padding:15px;
+border-left:5px solid #f39c12;
+border-radius:10px;
+margin-top:10px;
+}
+
+.gambar{
+height:180px;
+background:#ddd;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:10px;
+margin-top:10px;
+}
+
+.info{
+background:#fff8e6;
+border-left:5px solid #f39c12;
+}
+
+.btn{
+display:inline-block;
+background:#f39c12;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:10px;
+margin-top:15px;
+}
+
+.btn:hover{
+background:#d68910;
+}
+
+iframe{
+width:100%;
+height:450px;
+border:none;
+border-radius:15px;
+}
+
+textarea{
+width:100%;
+height:120px;
+padding:10px;
+border-radius:10px;
+border:1px solid #ccc;
+margin-top:10px;
+}
+
+input[type=file]{
+margin-top:15px;
+}
+
+.demo-skor{
+text-align:center;
+padding:20px;
+background:#fff8e6;
+border-radius:15px;
+}
+
+.demo-skor h3{
+font-size:35px;
+color:#f39c12;
+}
+
+.koin{
+font-size:70px;
+margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+<h1>🏆 Proyek 5 : Penghitung Skor Otomatis</h1>
+
+<p>Membuat sistem skor menggunakan Variabel pada Scratch</p>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📖 Deskripsi Proyek</h2>
+
+<p>
+Pada proyek ini kamu akan membuat permainan sederhana yang memiliki sistem skor.
+Setiap kali pemain menyentuh atau mengambil koin, skor akan bertambah secara otomatis menggunakan Variabel.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 Tujuan Pembelajaran</h2>
+
+<ul>
+
+<li>Memahami konsep Variabel.</li>
+
+<li>Menggunakan Events.</li>
+
+<li>Membuat sistem skor pada game.</li>
+
+<li>Melatih kemampuan berpikir logis.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>📚 Materi yang Diterapkan</h2>
+
+<ul>
+
+<li>Variabel</li>
+
+<li>Events</li>
+
+<li>Motion</li>
+
+<li>Computational Thinking</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🛠 Alat dan Bahan</h2>
+
+<ul>
+
+<li>Laptop atau komputer.</li>
+
+<li>Scratch Online atau Offline.</li>
+
+<li>Browser.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>📝 Tutorial Pembuatan</h2>
+
+<div class="langkah">
+
+<b>Langkah 1</b>
+
+<p>
+Buat sprite pemain dan sprite koin.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Sprite Pemain dan Koin
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 2</b>
+
+<p>
+Buat variabel baru dengan nama "Skor".
+</p>
+
+<div class="gambar">
+Tempat Screenshot Variabel
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 3</b>
+
+<p>
+Atur nilai awal skor menjadi 0.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Set Score to 0
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 4</b>
+
+<p>
+Gunakan blok If Touching untuk mendeteksi koin.
+</p>
+
+<div class="gambar">
+Tempat Screenshot If Touching
+</div>
+
+</div>
+
+<br>
+
+<div class="langkah">
+
+<b>Langkah 5</b>
+
+<p>
+Tambahkan blok Change Score by 1.
+</p>
+
+<div class="gambar">
+Tempat Screenshot Change Score
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>🎥 Video Tutorial</h2>
+
+<iframe
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<div class="card">
+
+<h2>🪙 Contoh Sistem Skor</h2>
+
+<div class="demo-skor">
+
+<h3>Skor : 5</h3>
+
+<div class="koin">
+🪙 🪙 🪙 🪙 🪙
+</div>
+
+<p>
+Setiap koin yang diambil akan menambah skor.
+</p>
+
+</div>
+
+</div>
+
+<div class="card info">
+
+<h2>✅ Hasil yang Diharapkan</h2>
+
+<ul>
+
+<li>Skor dimulai dari 0.</li>
+
+<li>Skor bertambah saat koin diambil.</li>
+
+<li>Variabel tampil di layar.</li>
+
+<li>Program berjalan tanpa error.</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🏆 Tantangan Proyek</h2>
+
+<ol>
+
+<li>Buat minimal 10 koin.</li>
+
+<li>Tambahkan efek suara saat koin diambil.</li>
+
+<li>Tampilkan pesan saat skor mencapai 10.</li>
+
+<li>Buat level baru ketika skor penuh.</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h2>🐞 Aktivitas Debugging</h2>
+
+<ol>
+
+<li>Periksa apakah variabel sudah dibuat.</li>
+
+<li>Periksa nilai awal skor.</li>
+
+<li>Periksa blok Change Score by 1.</li>
+
+<li>Periksa deteksi sentuhan koin.</li>
+
+<li>Jalankan ulang program.</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h2>🧠 Refleksi</h2>
+
+<ol>
+
+<li>Apa fungsi Variabel pada proyek ini?</li>
+
+<li>Mengapa skor harus dimulai dari 0?</li>
+
+<li>Bagaimana cara menambah skor?</li>
+
+<li>Apa kesalahan yang ditemukan saat membuat proyek?</li>
+
+<li>Bagaimana cara memperbaikinya?</li>
+
+</ol>
+
+<textarea placeholder="Tuliskan jawaban refleksi di sini..."></textarea>
+
+</div>
+
+<div class="card">
+
+<h2>📸 Bukti Hasil Proyek</h2>
+
+<p>
+Unggah screenshot hasil proyek yang telah dibuat.
+</p>
+
+<ul>
+
+<li>Screenshot blok program.</li>
+
+<li>Screenshot variabel skor.</li>
+
+<li>Screenshot saat skor bertambah.</li>
+
+</ul>
+
+<input type="file">
+
+</div>
+
+<a href="proyek-labirin.html" class="btn">
+⬅ Proyek Sebelumnya
+</a>
+
+<a href="proyek-konser.html" class="btn">
+Proyek Selanjutnya ➜
+</a>
+
+</div>
+
+</body>
+</html>

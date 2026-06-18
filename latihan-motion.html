@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Latihan Motion</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+.header{
+background:linear-gradient(135deg,#2196f3,#64b5f6);
+padding:50px;
+text-align:center;
+color:white;
+}
+
+.header h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+color:#2196f3;
+margin-bottom:15px;
+}
+
+.option{
+margin:10px 0;
+display:block;
+cursor:pointer;
+}
+
+.option input{
+margin-right:10px;
+}
+
+.btn{
+display:block;
+margin:30px auto;
+background:#2196f3;
+color:white;
+border:none;
+padding:15px 30px;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#1976d2;
+}
+
+#hasil{
+margin-top:20px;
+text-align:center;
+font-size:24px;
+font-weight:bold;
+}
+
+.kembali{
+display:block;
+width:250px;
+margin:20px auto;
+text-align:center;
+padding:12px;
+background:#333;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+.nilai-box{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+<div class="navbar">
+
+    <div class="menu">
+        <a href="dashboard.html">Home</a>
+        <a href="materi.html">Materi</a>
+        <a href="latihan.html">Latihan</a>
+        <a href="kuis.html">Kuis</a>
+    </div>
+
+</div>
+<h1>➡️ Latihan Motion</h1>
+
+<p>Jawablah 10 soal berikut dengan benar</p>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+<h3>1. Blok Motion digunakan untuk...</h3>
+<label class="option"><input type="radio" name="q1" value="1">Menggerakkan sprite</label>
+<label class="option"><input type="radio" name="q1" value="0">Memutar suara</label>
+<label class="option"><input type="radio" name="q1" value="0">Mengubah kostum</label>
+<label class="option"><input type="radio" name="q1" value="0">Menyimpan program</label>
+</div>
+
+<div class="card">
+<h3>2. Perintah Move 10 Steps berarti...</h3>
+<label class="option"><input type="radio" name="q2" value="1">Maju 10 langkah</label>
+<label class="option"><input type="radio" name="q2" value="0">Berputar 10 derajat</label>
+<label class="option"><input type="radio" name="q2" value="0">Mundur 10 langkah</label>
+<label class="option"><input type="radio" name="q2" value="0">Menghilang</label>
+</div>
+
+<div class="card">
+<h3>3. Perintah Turn 15 Degrees digunakan untuk...</h3>
+<label class="option"><input type="radio" name="q3" value="1">Memutar sprite</label>
+<label class="option"><input type="radio" name="q3" value="0">Menghapus sprite</label>
+<label class="option"><input type="radio" name="q3" value="0">Menambah suara</label>
+<label class="option"><input type="radio" name="q3" value="0">Mengubah warna</label>
+</div>
+
+<div class="card">
+<h3>4. Fungsi Go To X:Y adalah...</h3>
+<label class="option"><input type="radio" name="q4" value="1">Memindahkan sprite ke posisi tertentu</label>
+<label class="option"><input type="radio" name="q4" value="0">Mengubah kostum</label>
+<label class="option"><input type="radio" name="q4" value="0">Menambah skor</label>
+<label class="option"><input type="radio" name="q4" value="0">Memutar suara</label>
+</div>
+
+<div class="card">
+<h3>5. Fungsi Glide adalah...</h3>
+<label class="option"><input type="radio" name="q5" value="1">Bergerak secara halus</label>
+<label class="option"><input type="radio" name="q5" value="0">Menghilang</label>
+<label class="option"><input type="radio" name="q5" value="0">Menambah skor</label>
+<label class="option"><input type="radio" name="q5" value="0">Mengubah warna</label>
+</div>
+
+<div class="card">
+<h3>6. Jika sprite ingin bergerak mundur, nilai Move dapat dibuat...</h3>
+<label class="option"><input type="radio" name="q6" value="1">Negatif</label>
+<label class="option"><input type="radio" name="q6" value="0">Positif saja</label>
+<label class="option"><input type="radio" name="q6" value="0">Nol</label>
+<label class="option"><input type="radio" name="q6" value="0">Kosong</label>
+</div>
+
+<div class="card">
+<h3>7. Koordinat X pada Scratch menunjukkan posisi...</h3>
+<label class="option"><input type="radio" name="q7" value="1">Kiri dan kanan</label>
+<label class="option"><input type="radio" name="q7" value="0">Atas dan bawah</label>
+<label class="option"><input type="radio" name="q7" value="0">Depan dan belakang</label>
+<label class="option"><input type="radio" name="q7" value="0">Tengah</label>
+</div>
+
+<div class="card">
+<h3>8. Koordinat Y pada Scratch menunjukkan posisi...</h3>
+<label class="option"><input type="radio" name="q8" value="1">Atas dan bawah</label>
+<label class="option"><input type="radio" name="q8" value="0">Kiri dan kanan</label>
+<label class="option"><input type="radio" name="q8" value="0">Depan dan belakang</label>
+<label class="option"><input type="radio" name="q8" value="0">Tengah</label>
+</div>
+
+<div class="card">
+<h3>9. Motion sangat penting dalam pembuatan...</h3>
+<label class="option"><input type="radio" name="q9" value="1">Animasi dan permainan</label>
+<label class="option"><input type="radio" name="q9" value="0">Dokumen teks</label>
+<label class="option"><input type="radio" name="q9" value="0">Spreadsheet</label>
+<label class="option"><input type="radio" name="q9" value="0">Presentasi</label>
+</div>
+
+<div class="card">
+<h3>10. Kategori Motion pada Scratch berwarna...</h3>
+<label class="option"><input type="radio" name="q10" value="1">Biru</label>
+<label class="option"><input type="radio" name="q10" value="0">Hijau</label>
+<label class="option"><input type="radio" name="q10" value="0">Kuning</label>
+<label class="option"><input type="radio" name="q10" value="0">Ungu</label>
+</div>
+
+<button class="btn" onclick="hitungNilai()">
+<i class="fa-solid fa-check"></i> Selesai
+</button>
+
+<div id="hasil"></div>
+
+<a href="latihan.html" class="kembali">
+⬅ Kembali ke Menu Latihan
+</a>
+
+</div>
+
+<script>
+
+function hitungNilai(){
+
+let skor = 0;
+
+for(let i=1;i<=10;i++){
+
+let jawaban =
+document.querySelector('input[name="q'+i+'"]:checked');
+
+if(jawaban){
+skor += parseInt(jawaban.value);
+}
+
+}
+
+let nilai = skor * 10;
+
+let kategori = "";
+
+if(nilai >= 90){
+kategori = "🏆 Sangat Baik";
+}
+else if(nilai >= 80){
+kategori = "👍 Baik";
+}
+else if(nilai >= 70){
+kategori = "🙂 Cukup";
+}
+else{
+kategori = "📚 Perlu Belajar Lagi";
+}
+
+document.getElementById("hasil").innerHTML =
+
+'<div class="nilai-box">' +
+'Nilai Anda : <br><h2>'+nilai+'</h2>' +
+kategori +
+'</div>';
+
+}
+
+</script>
+
+</body>
+</html>
